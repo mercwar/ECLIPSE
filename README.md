@@ -50,7 +50,7 @@ Designed for seamless control and secure state routing, Eclipse combines retro t
     
 To install and deploy Eclipse for dc2url :
 #### Note: If you have Eclipse installed, you must uninstall and choose to reinstall in order to fetch the new web application menu.
-#### The Eclipse batch demo is no longer supported and has been moved [HERE](https://cron.iblogger.org/AI-DL)
+
 #
 ```bash
 irm "https://raw.githubusercontent.com/mercwar/dc2url/main/install.ps1" | iex
@@ -61,6 +61,8 @@ To display the demo in this readme :
 ```bash
 irm "https://raw.githubusercontent.com/mercwar/ECLIPSE/main/install.ps1" | iex
 ```
+
+#### ❗ The Eclipse batch demo below is no longer supported and has been moved [HERE](https://cron.iblogger.org/AI-DL)
 
 <div style="text-align: center; margin-bottom: 24px;">
     <a target="_self" title="CLICK HERE to ENTER the GATEWAY FREE!" href="https://mercwar.github.io/Constellation/index.html">
